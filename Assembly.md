@@ -41,13 +41,13 @@ Then, using the leftover cardboard from the Amazon box that the mirror came in, 
 
 ### Step 5. Tape Arduino and distance sensor to cardboard chassis
 
-A combination of duct and electrical tape was used to secure the electronic components safely to the chassis. To enable easy connection to the Pi, a USB-C to USB cable was secured to the Arduino and led out of the chassis. 
+A combination of duct and electrical tape was used to secure the electronic components safely to the chassis.
 
 ![](https://dl.dropboxusercontent.com/s/v42n6deqf8j9fsc/Photo%20May%2009%2C%2011%2018%2023%20PM.jpg?dl=0)
 
 ### Step 6. Connect Pi
 
-Finally, the Raspberry Pi was connected to the monitor via HDMI, the Arduino via USB, and the power supply via its external adapter.
+Finally, the Raspberry Pi was connected to the monitor via HDMI, the Arduino via USB to USB-C, and the power supply via its external adapter. 
 
 To activate the distance sensor after boot, 
 ```
