@@ -1,7 +1,7 @@
 Our smart mirror consisted of five physical components:
 - HDMI-compatible monitor (ET's personal)
 - Raspberry Pi
-- Arduino-connected distance sensor **TODO: ADD MORE DETAIL ON SENSOR**
+- Arduino-connected Sharp IR distance sensor GP2Y0A21YK
 - Cardboard chassis
 - One-way mirror
 
@@ -13,7 +13,7 @@ The app uses [a rule-based tweet parser](https://github.com/emtseng/smart-mirror
 
 ### Step 2. Connect distance sensor to Arduino and Raspberry Pi
 
-**MB TODO**
+The distance sensor was connected to ground, 5V, and digital pin A0 on the Arduino Uno, and a micro USB cable connected the Arduino to Raspberry Pi. Three Arduino libraries were used to aid in the simplification and logging of sensor data : Wire, Running Median, and Distance Sensor. 
 
 ### Step 3. Set Raspberry Pi to serve the live display on boot
 
@@ -47,5 +47,12 @@ A combination of duct and electrical tape was used to secure the electronic comp
 ### Step 6. Connect Pi
 
 Finally, the Raspberry Pi was connected to the monitor via HDMI, the Arduino via USB, and the power supply via its external adapter.
+
+To activate the distance sensor after boot, 
+```
+ssh pi@ixe
+cd smart-mirror
+node sensor.js
+```
 
 **TODO: add photos**
