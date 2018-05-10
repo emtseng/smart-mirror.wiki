@@ -1,4 +1,4 @@
-For our final project, we built a smart mirror that displays a cheery greeting, the current weather, and the current status of the New York City subway trains. 
+For our final project, we built a smart mirror that displays a cheery greeting, the current weather, and the current status of the New York City subway trains. The mirror turns on when you walk up to it, and turns off when you walk away.
 
 ## Table of Contents
 
