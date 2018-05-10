@@ -43,7 +43,7 @@ Then, using the leftover cardboard from the Amazon box that the mirror came in, 
 
 A combination of duct and electrical tape was used to secure the electronic components safely to the chassis. To enable easy connection to the Pi, a USB-C to USB cable was secured to the Arduino and led out of the chassis. 
 
-![](https://www.dropbox.com/s/v42n6deqf8j9fsc/Photo%20May%2009%2C%2011%2018%2023%20PM.jpg?dl=0)
+![](https://dl.dropboxusercontent.com/s/v42n6deqf8j9fsc/Photo%20May%2009%2C%2011%2018%2023%20PM.jpg?dl=0)
 
 ### Step 6. Connect Pi
 
