@@ -10,3 +10,4 @@ For our final project, we built a smart mirror that displays a cheery greeting, 
 3. [Verplank diagrams](https://github.com/emtseng/smart-mirror/wiki/Verplank-diagrams)
 4. [State diagrams](https://github.com/emtseng/smart-mirror/wiki/State-diagrams)
 5. [Assembly](https://github.com/emtseng/smart-mirror/wiki/Assembly)
+6. [Citations and References] (https://github.com/emtseng/smart-mirror/wiki/citations-references)
