@@ -1,7 +1,7 @@
 For our final project, we built a smart mirror that displays a cheery greeting, the current weather, and the current status of the New York City subway trains. 
 
 ## The final product
-**TODO: put video here**
+[Video](https://vimeo.com/268906235)
 
 ## Table of Contents
 
