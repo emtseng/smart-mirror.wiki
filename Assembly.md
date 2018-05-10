@@ -36,13 +36,14 @@ In the resulting file, the following lines were added:
 
 Then, using the leftover cardboard from the Amazon box that the mirror came in, we constructed a chassis for the mirror that would envelop the monitor and give it the appearance of glass. 
 
-**TODO: add photos**
+![](https://dl.dropboxusercontent.com/s/ptsm1thhklqz7xv/Photo%20May%2009%2C%2011%2018%2050%20PM.jpg?dl=0)
+![](https://dl.dropboxusercontent.com/s/1lta0btnw2o6f8a/Photo%20May%2009%2C%2011%2018%2017%20PM.jpg?dl=0)
 
 ### Step 5. Tape Arduino and distance sensor to cardboard chassis
 
 A combination of duct and electrical tape was used to secure the electronic components safely to the chassis. To enable easy connection to the Pi, a USB-C to USB cable was secured to the Arduino and led out of the chassis. 
 
-**TODO: add photos**
+![](https://www.dropbox.com/s/v42n6deqf8j9fsc/Photo%20May%2009%2C%2011%2018%2023%20PM.jpg?dl=0)
 
 ### Step 6. Connect Pi
 
@@ -54,5 +55,3 @@ ssh pi@ixe
 cd smart-mirror
 node sensor.js
 ```
-
-**TODO: add photos**
