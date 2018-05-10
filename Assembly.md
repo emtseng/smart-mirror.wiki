@@ -34,7 +34,7 @@ In the resulting file, the following lines were added:
 
 ### Step 4. Build cardboard chassis for mirror
 
-Then, using the leftover cardboard from the Amazon box that the mirror came in, we constructed a chassis for the mirror that would envelop the monitor and give it the appearance of glass. 
+Then, using the leftover cardboard from the Amazon box that the mirror came in, we constructed a chassis for the mirror that would envelop the monitor and give it the appearance of glass. A hole was cut out in the top of the chassis just snug enough to fit the distance sensor.
 
 ![](https://dl.dropboxusercontent.com/s/ptsm1thhklqz7xv/Photo%20May%2009%2C%2011%2018%2050%20PM.jpg?dl=0)
 ![](https://dl.dropboxusercontent.com/s/1lta0btnw2o6f8a/Photo%20May%2009%2C%2011%2018%2017%20PM.jpg?dl=0)
