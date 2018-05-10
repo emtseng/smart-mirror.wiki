@@ -1,1 +1,1 @@
-<img src= "https://www.dropbox.com/s/em2n46f09rtfufb/verplank.jpg?dl=0">
+<img src="https://dl.dropboxusercontent.com/s/em2n46f09rtfufb/verplank.jpg?dl=0">
