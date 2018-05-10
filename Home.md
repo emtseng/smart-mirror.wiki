@@ -1,11 +1,5 @@
 For our final project, we built a smart mirror that displays a cheery greeting, the current weather, and the current status of the New York City subway trains. 
 
-## The final product
-
-![](https://dl.dropboxusercontent.com/s/z2uocfsqo2elpqq/Photo%20May%2006%2C%2012%2042%2041%20AM.jpg?dl=0)![](https://dl.dropboxusercontent.com/s/1b03d3s4etw97qn/Screen%20Shot%202018-05-10%20at%201.01.42%20PM.png?dl=0)
-
-[Video](https://vimeo.com/268906235)
-
 ## Table of Contents
 
 1. [Design inspiration](https://github.com/emtseng/smart-mirror/wiki/Design-inspiration)
@@ -14,3 +8,10 @@ For our final project, we built a smart mirror that displays a cheery greeting, 
 4. [State diagrams](https://github.com/emtseng/smart-mirror/wiki/State-diagrams)
 5. [Assembly](https://github.com/emtseng/smart-mirror/wiki/Assembly)
 6. [Citations and References](https://github.com/emtseng/smart-mirror/wiki/Citations-References)
+
+## The final product
+
+[Video](https://vimeo.com/268906235)
+
+![](https://dl.dropboxusercontent.com/s/z2uocfsqo2elpqq/Photo%20May%2006%2C%2012%2042%2041%20AM.jpg?dl=0)
+![](https://dl.dropboxusercontent.com/s/1b03d3s4etw97qn/Screen%20Shot%202018-05-10%20at%201.01.42%20PM.png?dl=0)
